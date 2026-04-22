@@ -1,0 +1,84 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Work+Sans:wght@600&family=Playfair+Display:ital,wght@1,500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-outline: #717973;
+  --color-inverse-primary: #a5d0b9;
+  --color-on-tertiary-fixed-variant: #4a4643;
+  --color-on-primary-fixed: #002114;
+  --color-surface-bright: #f9faf6;
+  --color-on-secondary-fixed: #241a00;
+  --color-secondary: #735c00;
+  --color-surface-container-highest: #e2e3e0;
+  --color-on-surface-variant: #414844;
+  --color-background: #f9faf6;
+  --color-secondary-fixed: #ffe088;
+  --color-error: #ba1a1a;
+  --color-surface-tint: #3f6653;
+  --color-primary: #012d1d;
+  --color-primary-fixed: #c1ecd4;
+  --color-secondary-fixed-dim: #e9c349;
+  --color-on-surface: #1a1c1a;
+  --color-surface-container-high: #e8e8e5;
+  --color-on-primary: #ffffff;
+  --color-tertiary-fixed: #e8e1dd;
+  --color-on-error: #ffffff;
+  --color-tertiary-container: #3f3b38;
+  --color-inverse-on-surface: #f0f1ee;
+  --color-on-tertiary-container: #aba5a1;
+  --color-primary-fixed-dim: #a5d0b9;
+  --color-on-tertiary-fixed: #1e1b19;
+  --color-surface-container-low: #f3f4f1;
+  --color-on-primary-container: #86af99;
+  --color-on-secondary-container: #745c00;
+  --color-inverse-surface: #2f312f;
+  --color-on-primary-fixed-variant: #274e3d;
+  --color-surface-container-lowest: #ffffff;
+  --color-on-tertiary: #ffffff;
+  --color-primary-container: #1b4332;
+  --color-surface: #f9faf6;
+  --color-on-secondary-fixed-variant: #574500;
+  --color-surface-variant: #e2e3e0;
+  --color-on-background: #1a1c1a;
+  --color-secondary-container: #fed65b;
+  --color-surface-dim: #dadad7;
+  --color-error-container: #ffdad6;
+  --color-outline-variant: #c1c8c2;
+  --color-tertiary-fixed-dim: #ccc5c1;
+  --color-on-secondary: #ffffff;
+  --color-tertiary: #292623;
+  --color-surface-container: #eeeeeb;
+  --color-on-error-container: #93000a;
+
+  --spacing-gutter: 32px;
+  --spacing-unit: 8px;
+  --spacing-margin-mobile: 20px;
+  --spacing-container-max: 1280px;
+  --spacing-section-padding: 120px;
+
+  --font-body-lg: "Inter", sans-serif;
+  --font-headline-lg: "Inter", sans-serif;
+  --font-body-md: "Inter", sans-serif;
+  --font-headline-md: "Inter", sans-serif;
+  --font-display-xl: "Inter", sans-serif;
+  --font-label-sm: "Work Sans", sans-serif;
+  --font-serif: "Playfair Display", serif;
+
+  --text-body-lg: 18px;
+  --text-headline-lg: 40px;
+  --text-body-md: 16px;
+  --text-headline-md: 32px;
+  --text-display-xl: 64px;
+  --text-label-sm: 14px;
+}
+
+.text-body-lg { line-height: 1.6; font-weight: 400; }
+.text-headline-lg { line-height: 1.2; font-weight: 700; letter-spacing: -0.01em; }
+.text-body-md { line-height: 1.6; font-weight: 400; }
+.text-headline-md { line-height: 1.3; font-weight: 600; }
+.text-display-xl { line-height: 1.1; font-weight: 700; letter-spacing: -0.02em; }
+.text-label-sm { line-height: 1.0; font-weight: 600; letter-spacing: 0.05em; }
+
+html {
+    /* smooth scroll removed, handled by lenis */
+}
